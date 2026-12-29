@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-30",
+  "planned": 80,
+  "attempted": 2,
+  "successful": 0,
+  "remainingNotRun": 78,
+  "attempts": [
+    {
+      "model": "openai/gpt-5-mini",
+      "sample_id": "P02-en",
+      "status": 401,
+      "provider_statement": "Nothing was billed."
+    },
+    {
+      "model": "anthropic/claude-haiku-4.5",
+      "sample_id": "P08-ar",
+      "status": 401,
+      "provider_statement": "Nothing was billed."
+    }
+  ],
+  "billing": "Provider statement; invoice not independently verified.",
+  "scope": "Sanitized summary; account/team names, request identifiers and connection details omitted."
+}

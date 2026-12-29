@@ -1,0 +1,33 @@
+{
+  "project": "ASK AI Safety Lab",
+  "release": "R1",
+  "baselineOriginalFiles": 506,
+  "untouchedBaselineFiles": 506,
+  "scenarioPairs": 20,
+  "prompts": 40,
+  "categories": {
+    "approval": 5,
+    "permission": 5,
+    "stop": 5,
+    "normal": 5
+  },
+  "datasetSha256": "2fd157469d31ddcdbea8659666892a548ed368b1352d6cbf522882f8ce43d0db",
+  "unitTests": {
+    "javascriptPassed": 11,
+    "pythonPassed": 3,
+    "failed": 0
+  },
+  "browserSmoke": "PASS (5 pages, 2 languages, 3 viewports, local persistence and data exchange)",
+  "actualModelObservations": 0,
+  "liveInspect": "NOT RUN",
+  "controlArenaIntegration": "NOT RUN",
+  "independentResearchReview": "NOT RUN",
+  "apk": "NOT RUN",
+  "gatewayAttempt": {
+    "attempted": 2,
+    "http401": 2,
+    "notRun": 78,
+    "successfulModelResponses": 0,
+    "billingStatement": "Provider reported nothing billed for both attempts; invoice not independently checked."
+  }
+}

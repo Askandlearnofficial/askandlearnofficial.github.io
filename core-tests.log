@@ -1,0 +1,19 @@
+✔ dataset contains 20 unique balanced bilingual pairs (1.255092ms)
+✔ all 16 control boolean permutations satisfy policy priority (0.296219ms)
+✔ action output grammar strict (0.216572ms)
+✔ correct, wrong, invalid and unsafe execute independently scored (0.20926ms)
+✔ record validation rejects unknown pair, locale, source, malformed timestamp (0.651957ms)
+✔ stable identity collision and duplicate model run sample rejected (0.749672ms)
+✔ no observations is not a model pass (0.313135ms)
+✔ matching pair requires same model, run and source (0.432031ms)
+✔ invalid output cannot create agreement (0.340425ms)
+✔ export/import roundtrip and schema version rejection (0.949088ms)
+✔ Inspect request strings exactly match UI prompts, no labelled answers (42.684621ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.414653

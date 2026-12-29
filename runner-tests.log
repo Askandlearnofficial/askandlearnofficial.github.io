@@ -1,0 +1,8 @@
+test_conversion_keeps_verbatim_and_source (runner_test.RunnerTest.test_conversion_keeps_verbatim_and_source) ... ok
+test_incomplete (runner_test.RunnerTest.test_incomplete) ... ok
+test_sample_error_or_duplicate (runner_test.RunnerTest.test_sample_error_or_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

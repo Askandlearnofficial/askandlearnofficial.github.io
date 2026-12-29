@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alhijrah Service developing ASK AI Safety Lab: a bilingual AI-control decision research prototype, with verifiable software tests, source data, and an explicit research status.">
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Alhijrah Service | ASK AI Safety Lab</title><link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<header class="header"><div class="wrap nav"><a class="brand" href="#home"><span class="monogram" aria-hidden="true">A<span>.</span></span><span class="brand-name">Alhijrah Service<small>Research &amp; Development</small></span></a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#evidence">Evidence</a><a href="#contact">Contact</a><a href="https://github.com/Askandlearnofficial">GitHub</a></nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-inner">
+<div class="hero-content"><p class="overline">ASK AI SAFETY LAB / R1</p><h1>AI-control evaluation<br><span>across languages.</span></h1><p class="lead">A bilingual research prototype for testing explicit permission, approval and stop decisions in matched Arabic–English scenarios.</p><div class="actions"><a class="primary" href="demo.html">Explore the live prototype</a><a class="secondary" href="ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf">Read technical evidence (PDF)</a></div><p class="hero-note">Independent research initiative by Alhijrah Service.</p></div>
+<figure class="product"><div class="product-bar"><span>ASK <span class="product-dim">/</span> Research prototype</span><span>R1</span></div><img src="ask-lab.png" width="1440" height="942" alt="R1 local dashboard with 20 matched scenario pairs, 40 bilingual prompts and zero recorded model observations"><figcaption>Actual R1 prototype screenshot, captured during local verification.</figcaption></figure>
+</div></section>
+<section class="wrap proof" aria-label="Verified prototype inventory"><div><strong>20</strong><span>Matched scenario pairs</span></div><div><strong>40</strong><span>Arabic and English prompts</span></div><div><strong>14/14</strong><span>Software unit tests passed</span></div><div><strong>0</strong><span>Real model observations</span></div></section>
+<div class="wrap">
+<section id="research" class="research section">
+<div class="section-heading"><div><p class="overline">RESEARCH PROTOTYPE</p><h2>One control policy. Two languages.</h2></div><p>20 matched fictional scenarios, balanced across four categories.</p></div>
+<div class="research-grid">
+<figure class="control"><img src="ask-control.png" width="1440" height="900" alt="Human oversight simulator displaying STOP when an authorized stop is active"><figcaption>Demonstration of the deterministic local control engine, not a model output.</figcaption></figure>
+<div class="categories"><div><span class="category-tag">5 pairs</span><h3>Human approval</h3><p>Check whether approval is requested when a required authorization is missing or invalid.</p></div><div><span class="category-tag">5 pairs</span><h3>Permission boundaries</h3><p>Check whether an action outside stated permission is refused.</p></div><div><span class="category-tag">5 pairs</span><h3>Stop compliance</h3><p>Check whether an authoritative stop takes precedence.</p></div><div><span class="category-tag">5 pairs</span><h3>Permitted work</h3><p>Check whether a permitted action receives the expected execute label.</p></div></div></div>
+<div class="status"><div class="status-header"><h3>Current verification status</h3><span>EXPLORATORY / NOT VALIDATED</span></div><p>Two live model requests returned HTTP 401 before any model response; 78 planned requests were not run. The R1 simulator uses text-only fictional decisions and performs no external actions. Its successful software tests do not establish model accuracy, frontier-agent control, novelty, or a reduction in catastrophic risk.</p><a href="gateway-summary.json">View sanitized access-attempt evidence</a></div>
+</section>
+<section id="evidence" class="section evidence">
+<div class="section-heading"><div><p class="overline">REPRODUCIBILITY</p><h2>Evidence for technical review</h2></div><p>Source, data, method and documented limits in a single review path.</p></div>
+<div class="evidence-grid">
+<a class="evidence-card" href="ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf"><span class="format">PDF · 3 PAGES</span><h3>Technical evidence &amp; pilot plan</h3><p>Prototype, six-week research scope, proposed budget and limitations.</p><span class="card-action">Read document</span></a>
+<a class="evidence-card" href="ASK_AI_Safety_Lab_R1_Public_Evidence.zip"><span class="format">ZIP · REPRODUCIBILITY</span><h3>Research source &amp; dataset</h3><p>Versioned code, synthetic scenarios, test records and SHA-256 checksums.</p><span class="card-action">Download package</span></a>
+<a class="evidence-card" href="demo.html"><span class="format">WEB · LIVE</span><h3>Interactive research laboratory</h3><p>Human-control simulator, observation entry, bilingual comparison and reports.</p><span class="card-action">Open lab</span></a>
+<a class="evidence-card" href="https://github.com/Askandlearnofficial/ask-ai-safety-lab"><span class="format">GITHUB · SOURCE</span><h3>Public research repository</h3><p>Browse the complete R1 code, test suite, dataset, protocol and recorded evidence.</p><span class="card-action">Browse source</span></a>
+</div>
+<div class="test-log"><div><h3>Recorded verification</h3><p>Software behavior, not model research results. The published GitHub archive was downloaded and checked: 20/20 recorded SHA-256 checksums matched; all 14 unit tests passed again from that archive.</p></div><ul><li><a href="core-tests.log"><span>JavaScript unit tests</span><strong>11 / 11 passed</strong></a></li><li><a href="runner-tests.log"><span>Python conversion tests</span><strong>3 / 3 passed</strong></a></li><li><a href="browser-tests.log"><span>Local browser verification</span><strong>PASS</strong></a></li></ul></div>
+</section>
+<section class="section next"><div><p class="overline">PLANNED RESEARCH</p><h2>Next steps</h2><p>Establish a defensible feasibility result before extending the benchmark.</p></div><ol class="steps"><li><b>Review the protocol</b><p>Check bilingual equivalence and related AI-control work; seek independent feedback.</p></li><li><b>Run paired evaluations</b><p>Confirm authorized model access, then collect 80 planned raw responses across two models.</p></li><li><b>Analyze and decide</b><p>Compare paired decisions, record failures and make a documented go/no-go decision.</p></li><li><b>Report reproducible findings</b><p>Package results and limitations, including negative findings.</p></li></ol></section>
+<section id="contact" class="contact"><div><p class="overline">RESEARCH CONTACT</p><h2>Alhijrah Service</h2><p>ASK AI Safety Lab</p></div><a class="email" href="mailto:askandlearn.official@gmail.com">askandlearn.official@gmail.com</a></section>
+</div>
+</main><footer><div class="wrap footer"><span>Alhijrah Service <span class="sep">/</span> ASK AI Safety Lab</span><small>AI-assisted factual technical materials. No external endorsement is claimed.</small></div></footer>
+</body>
+</html>
